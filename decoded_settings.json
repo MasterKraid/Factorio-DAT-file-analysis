@@ -1,0 +1,5938 @@
+{
+  "factorio_version": "2.0.76.0",
+  "header_bool_flag": 0,
+  "settings": {
+    "_type": "dictionary",
+    "_flag": 0,
+    "value": {
+      "startup": {
+        "_type": "dictionary",
+        "_flag": 0,
+        "value": {
+          "aircraft-sound-setting": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "aircraft-hardmode": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "aircraft-belt-immunity": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "non-combat-mode": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "inserter-immunity": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "lock-surfaces-space-age": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "carbon-fiber-aircraft": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "use-old-stats": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "disable-tank-controls": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "fuel-consumption-multiplier": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 10.0
+              }
+            }
+          },
+          "experimental-features": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "shadow-end-animation-speed-cargo-plane": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 270.4101033689385
+              }
+            }
+          },
+          "shadow-end-animation-speed-cargo-plane-carbon-fiber": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 191.2088177935317
+              }
+            }
+          },
+          "shadow-end-animation-speed-flying-fortress": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 354.0499335339982
+              }
+            }
+          },
+          "shadow-end-animation-speed-flying-fortress-carbon-fiber": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 250.35110888053657
+              }
+            }
+          },
+          "shadow-end-animation-speed-gunship": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 306.61623664863447
+              }
+            }
+          },
+          "shadow-end-animation-speed-gunship-carbon-fiber": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 216.81042015614867
+              }
+            }
+          },
+          "shadow-end-animation-speed-jet": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 354.0499335339982
+              }
+            }
+          },
+          "shadow-end-animation-speed-jet-carbon-fiber": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 250.35110888053657
+              }
+            }
+          },
+          "my_stack_factor": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 10
+              }
+            }
+          },
+          "my_stack_offset": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 0
+              }
+            }
+          },
+          "my_mag_factor": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 10
+              }
+            }
+          },
+          "my_mag_offset": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 0
+              }
+            }
+          },
+          "my_default_req_amount": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 10
+              }
+            }
+          },
+          "my_running_speed_factor": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 1
+              }
+            }
+          },
+          "bnl-enable": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "bnl-glow": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "bnl-include-mining-drills": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "bnl-indicator-size": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "small"
+              }
+            }
+          },
+          "bnl-color-disabled": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "dictionary",
+                "_flag": 0,
+                "value": {
+                  "r": {
+                    "_type": "number",
+                    "_flag": 0,
+                    "value": 1.0
+                  },
+                  "g": {
+                    "_type": "number",
+                    "_flag": 0,
+                    "value": 0.0
+                  },
+                  "b": {
+                    "_type": "number",
+                    "_flag": 0,
+                    "value": 0.0
+                  },
+                  "a": {
+                    "_type": "number",
+                    "_flag": 0,
+                    "value": 1.0
+                  }
+                }
+              }
+            }
+          },
+          "bnl-color-full_output": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "dictionary",
+                "_flag": 0,
+                "value": {
+                  "r": {
+                    "_type": "number",
+                    "_flag": 0,
+                    "value": 1.0
+                  },
+                  "g": {
+                    "_type": "number",
+                    "_flag": 0,
+                    "value": 1.0
+                  },
+                  "b": {
+                    "_type": "number",
+                    "_flag": 0,
+                    "value": 0.0
+                  },
+                  "a": {
+                    "_type": "number",
+                    "_flag": 0,
+                    "value": 1.0
+                  }
+                }
+              }
+            }
+          },
+          "bnl-color-idle": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "dictionary",
+                "_flag": 0,
+                "value": {
+                  "r": {
+                    "_type": "number",
+                    "_flag": 0,
+                    "value": 1.0
+                  },
+                  "g": {
+                    "_type": "number",
+                    "_flag": 0,
+                    "value": 0.0
+                  },
+                  "b": {
+                    "_type": "number",
+                    "_flag": 0,
+                    "value": 0.0
+                  },
+                  "a": {
+                    "_type": "number",
+                    "_flag": 0,
+                    "value": 1.0
+                  }
+                }
+              }
+            }
+          },
+          "bnl-color-insufficient_input": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "dictionary",
+                "_flag": 0,
+                "value": {
+                  "r": {
+                    "_type": "number",
+                    "_flag": 0,
+                    "value": 1.0
+                  },
+                  "g": {
+                    "_type": "number",
+                    "_flag": 0,
+                    "value": 0.0
+                  },
+                  "b": {
+                    "_type": "number",
+                    "_flag": 0,
+                    "value": 0.0
+                  },
+                  "a": {
+                    "_type": "number",
+                    "_flag": 0,
+                    "value": 1.0
+                  }
+                }
+              }
+            }
+          },
+          "bnl-color-low_power": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "dictionary",
+                "_flag": 0,
+                "value": {
+                  "r": {
+                    "_type": "number",
+                    "_flag": 0,
+                    "value": 1.0
+                  },
+                  "g": {
+                    "_type": "number",
+                    "_flag": 0,
+                    "value": 0.5
+                  },
+                  "b": {
+                    "_type": "number",
+                    "_flag": 0,
+                    "value": 0.0
+                  },
+                  "a": {
+                    "_type": "number",
+                    "_flag": 0,
+                    "value": 1.0
+                  }
+                }
+              }
+            }
+          },
+          "bnl-color-no_minable_resources": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "dictionary",
+                "_flag": 0,
+                "value": {
+                  "r": {
+                    "_type": "number",
+                    "_flag": 0,
+                    "value": 1.0
+                  },
+                  "g": {
+                    "_type": "number",
+                    "_flag": 0,
+                    "value": 0.0
+                  },
+                  "b": {
+                    "_type": "number",
+                    "_flag": 0,
+                    "value": 0.0
+                  },
+                  "a": {
+                    "_type": "number",
+                    "_flag": 0,
+                    "value": 1.0
+                  }
+                }
+              }
+            }
+          },
+          "bnl-color-no_power": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "dictionary",
+                "_flag": 0,
+                "value": {
+                  "r": {
+                    "_type": "number",
+                    "_flag": 0,
+                    "value": 1.0
+                  },
+                  "g": {
+                    "_type": "number",
+                    "_flag": 0,
+                    "value": 0.0
+                  },
+                  "b": {
+                    "_type": "number",
+                    "_flag": 0,
+                    "value": 0.0
+                  },
+                  "a": {
+                    "_type": "number",
+                    "_flag": 0,
+                    "value": 1.0
+                  }
+                }
+              }
+            }
+          },
+          "bnl-color-working": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "dictionary",
+                "_flag": 0,
+                "value": {
+                  "r": {
+                    "_type": "number",
+                    "_flag": 0,
+                    "value": 0.0
+                  },
+                  "g": {
+                    "_type": "number",
+                    "_flag": 0,
+                    "value": 1.0
+                  },
+                  "b": {
+                    "_type": "number",
+                    "_flag": 0,
+                    "value": 0.0
+                  },
+                  "a": {
+                    "_type": "number",
+                    "_flag": 0,
+                    "value": 1.0
+                  }
+                }
+              }
+            }
+          },
+          "dectorio-landscaping": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "dectorio-waterfill": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "dectorio-decoratives": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "dectorio-lawnmower": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "dectorio-wood": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "dectorio-gravel": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "dectorio-concrete": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "dectorio-painted-concrete": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "dectorio-walls": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "dectorio-signals": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "dectorio-item-group": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "dectorio-vanilla-hazard-concrete-style": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "dectorio-landscaping-blueprintable": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "dectorio-remove-decoratives-near-entity": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "dectorio-painted-concrete-speed-modifier": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 1.0
+              }
+            }
+          },
+          "dectorio-decorative-removal-probability": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 1.0
+              }
+            }
+          },
+          "dectorio-flooring-stack-size": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 100
+              }
+            }
+          },
+          "dectorio-landscaping-stack-size": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 100
+              }
+            }
+          },
+          "dectorio-walls-stack-size": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 100
+              }
+            }
+          },
+          "dectorio-waterfill-tiles": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "all"
+              }
+            }
+          },
+          "ee-lab-tile-graphics": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "default"
+              }
+            }
+          },
+          "ee-allow-changing-aggregate-chest-filters": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "ee-controller-inventory_size": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 150
+              }
+            }
+          },
+          "ee-controller-enable_flash_light": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "ee-controller-render_as_day": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "ee-controller-instant_blueprint_building": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "ee-controller-instant_deconstruction": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "ee-controller-instant_upgrading": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "ee-controller-instant_rail_planner": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "ee-controller-show_additional_entity_info_gui": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "ee-controller-fill_built_entity_energy_buffers": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "ee-controller-show_character_tab_in_controller_gui": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "ee-controller-show_infinity_filters_in_controller_gui": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "honk-groups": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "none,diesel,steam,boat,ship"
+              }
+            }
+          },
+          "honk-speakers": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "honk-sound-range-boat": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 8.0
+              }
+            }
+          },
+          "honk-sound-volume-boat": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 1.0
+              }
+            }
+          },
+          "honk-sound-range-diesel": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 8.0
+              }
+            }
+          },
+          "honk-sound-volume-diesel": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 1.0
+              }
+            }
+          },
+          "honk-sound-range-ship": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 12.0
+              }
+            }
+          },
+          "honk-sound-volume-ship": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 1.5
+              }
+            }
+          },
+          "honk-sound-range-steam": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 8.0
+              }
+            }
+          },
+          "honk-sound-volume-steam": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 1.0
+              }
+            }
+          },
+          "charxpmod_LV_Health_Bonus": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 30
+              }
+            }
+          },
+          "charxpmod_LV_Armor_Bonus": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 2.0
+              }
+            }
+          },
+          "charxpmod_LV_Run_Speed": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 10
+              }
+            }
+          },
+          "charxpmod_LV_Damage_Bonus": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 4
+              }
+            }
+          },
+          "charxpmod_LV_Damage_Critical": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 0.5
+              }
+            }
+          },
+          "charxpmod_LV_Magic": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 1
+              }
+            }
+          },
+          "charxpmod_LV_Craft_Speed": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 15
+              }
+            }
+          },
+          "charxpmod_LV_Mining_Speed": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 10
+              }
+            }
+          },
+          "charxpmod_LV_Reach_Dist": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 1
+              }
+            }
+          },
+          "charxpmod_LV_Inv_Bonus": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 5
+              }
+            }
+          },
+          "charxpmod_LV_InvTrash_Bonus": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 5
+              }
+            }
+          },
+          "charxpmod_LV_Robot_Bonus": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 5
+              }
+            }
+          },
+          "charxpmod_xp_maxlevel": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 100
+              }
+            }
+          },
+          "charxpmod_xp_maxlevel_ability": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 20
+              }
+            }
+          },
+          "charxpmod_xpinilevel": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 600
+              }
+            }
+          },
+          "charxpmod_xpmult": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 1.55
+              }
+            }
+          },
+          "charxpmod_xp_mp_reductor": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 0.023
+              }
+            }
+          },
+          "charxpmod_xp_multiplier_bonus": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 1.0
+              }
+            }
+          },
+          "charxpmod_enable_potion_loot": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "vibPaint-paintActives": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "Warehousing-icon-scaling": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "Warehousing-copy-logistic-system": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "Warehousing-sixteen-mode": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "aai-loaders-mode": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "expensive"
+              }
+            }
+          },
+          "aai-loaders-require-electricity": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "aai-loaders-lubricant-recipe": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "auto"
+              }
+            }
+          },
+          "aai-loaders-fit-assemblers": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "start-with-vehicle-miner": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "alien-biomes-disable-vegetation": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "Disabled"
+              }
+            }
+          },
+          "alien-biomes-include-dirt-aubergine": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "Enabled"
+              }
+            }
+          },
+          "alien-biomes-include-dirt-beige": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "Enabled"
+              }
+            }
+          },
+          "alien-biomes-include-dirt-black": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "Enabled"
+              }
+            }
+          },
+          "alien-biomes-include-dirt-brown": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "Enabled"
+              }
+            }
+          },
+          "alien-biomes-include-dirt-cream": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "Enabled"
+              }
+            }
+          },
+          "alien-biomes-include-dirt-dustyrose": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "Enabled"
+              }
+            }
+          },
+          "alien-biomes-include-dirt-grey": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "Enabled"
+              }
+            }
+          },
+          "alien-biomes-include-dirt-purple": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "Enabled"
+              }
+            }
+          },
+          "alien-biomes-include-dirt-red": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "Enabled"
+              }
+            }
+          },
+          "alien-biomes-include-dirt-tan": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "Enabled"
+              }
+            }
+          },
+          "alien-biomes-include-dirt-violet": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "Enabled"
+              }
+            }
+          },
+          "alien-biomes-include-dirt-white": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "Enabled"
+              }
+            }
+          },
+          "alien-biomes-include-frozen": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "Enabled"
+              }
+            }
+          },
+          "alien-biomes-include-grass-blue": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "Enabled"
+              }
+            }
+          },
+          "alien-biomes-include-grass-green": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "Enabled"
+              }
+            }
+          },
+          "alien-biomes-include-grass-mauve": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "Enabled"
+              }
+            }
+          },
+          "alien-biomes-include-grass-olive": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "Enabled"
+              }
+            }
+          },
+          "alien-biomes-include-grass-orange": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "Enabled"
+              }
+            }
+          },
+          "alien-biomes-include-grass-purple": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "Enabled"
+              }
+            }
+          },
+          "alien-biomes-include-grass-red": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "Enabled"
+              }
+            }
+          },
+          "alien-biomes-include-grass-turquoise": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "Enabled"
+              }
+            }
+          },
+          "alien-biomes-include-grass-violet": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "Enabled"
+              }
+            }
+          },
+          "alien-biomes-include-grass-yellow": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "Enabled"
+              }
+            }
+          },
+          "alien-biomes-include-sand-aubergine": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "Enabled"
+              }
+            }
+          },
+          "alien-biomes-include-sand-beige": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "Enabled"
+              }
+            }
+          },
+          "alien-biomes-include-sand-black": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "Enabled"
+              }
+            }
+          },
+          "alien-biomes-include-sand-brown": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "Enabled"
+              }
+            }
+          },
+          "alien-biomes-include-sand-cream": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "Enabled"
+              }
+            }
+          },
+          "alien-biomes-include-sand-dustyrose": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "Enabled"
+              }
+            }
+          },
+          "alien-biomes-include-sand-grey": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "Enabled"
+              }
+            }
+          },
+          "alien-biomes-include-sand-purple": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "Enabled"
+              }
+            }
+          },
+          "alien-biomes-include-sand-red": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "Enabled"
+              }
+            }
+          },
+          "alien-biomes-include-sand-tan": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "Enabled"
+              }
+            }
+          },
+          "alien-biomes-include-sand-violet": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "Enabled"
+              }
+            }
+          },
+          "alien-biomes-include-sand-white": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "Enabled"
+              }
+            }
+          },
+          "alien-biomes-include-volcanic-blue": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "Enabled"
+              }
+            }
+          },
+          "alien-biomes-include-volcanic-green": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "Enabled"
+              }
+            }
+          },
+          "alien-biomes-include-volcanic-orange": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "Enabled"
+              }
+            }
+          },
+          "alien-biomes-include-volcanic-purple": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "Enabled"
+              }
+            }
+          },
+          "alien-biomes-include-inland-shallows": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "Enabled"
+              }
+            }
+          },
+          "alien-biomes-include-coastal-shallows": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "Enabled"
+              }
+            }
+          },
+          "alien-biomes-include-rivers": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "Disabled"
+              }
+            }
+          },
+          "tile-speed-reduction": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 100
+              }
+            }
+          },
+          "bigger-artillery-mod-enable-power-consumption": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "bigger-artillery-mod-power-consumption": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 10000
+              }
+            }
+          },
+          "bigger-artillery-mod-range-setting": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 2800
+              }
+            }
+          },
+          "bigger-artillery-mod-rotation-speed-setting": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 100
+              }
+            }
+          },
+          "bigger-artillery-mod-shooting-speed-setting": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 100
+              }
+            }
+          },
+          "bigger-artillery-mod-disable-range-color": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "bigger-artillery-mod-ammo-stack": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 50
+              }
+            }
+          },
+          "bigger-artillery-mod-inventory-stack": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 5
+              }
+            }
+          },
+          "bobmods-inserters-long1": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "bobmods-inserters-long2": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "bobmods-inserters-more2": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "floating_pole_enabled": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "offshore_oil_enabled": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "oil_rig_capacity": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 100
+              }
+            }
+          },
+          "oil_rigs_require_external_power": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "only-when-moduled"
+              }
+            }
+          },
+          "no_oil_for_oil_rig": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "no_shallow_oil": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "speed_modifier": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 1.0
+              }
+            }
+          },
+          "fuel_modifier": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 2.0
+              }
+            }
+          },
+          "tanker_capacity": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 250
+              }
+            }
+          },
+          "no_catching_fish": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "use_dark_blue_waterways": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "spitter-spit-blockable": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "worm-spit-blockable": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "rockets-blockable": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "pools-affect-structures": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "pools-affect-flying": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "shotguns-hit-friendly": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "unit-speed": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 100
+              }
+            }
+          },
+          "unit-health": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 100
+              }
+            }
+          },
+          "unit-range": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 100
+              }
+            }
+          },
+          "worm-health": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 100
+              }
+            }
+          },
+          "worm-range": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 100
+              }
+            }
+          },
+          "spawner-health": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 100
+              }
+            }
+          },
+          "Factorissimo2-alt-graphics": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "Factorissimo2-disable-new-tile-effects": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "Factorissimo2-cheap-research": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "jetpack-volume": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 30
+              }
+            }
+          },
+          "large-storage-tank-fluid-size": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 100000
+              }
+            }
+          },
+          "lex-jet-volume-control-settings": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 5
+              }
+            }
+          },
+          "lex-aircraft-scale-settings": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 1.0
+              }
+            }
+          },
+          "lex-flying-cargo-speed-settings": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 100.0
+              }
+            }
+          },
+          "lex-flying-gunship-speed-settings": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 170.0
+              }
+            }
+          },
+          "lex-flying-heavyship-speed-settings": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 120.0
+              }
+            }
+          },
+          "lex-flying-cargo-inventory-size-settings": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 40
+              }
+            }
+          },
+          "lex-gunship-inventory-size-settings": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 10
+              }
+            }
+          },
+          "lex-flying-heavyship-inventory-size-settings": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 20
+              }
+            }
+          },
+          "lex-flying-cargo-trash-inventory-size-settings": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 20
+              }
+            }
+          },
+          "lex-gunship-trash-inventory-size-settings": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 0
+              }
+            }
+          },
+          "lex-flying-heavyship-trash-inventory-size-settings": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 0
+              }
+            }
+          },
+          "derpy-artillery-cooldown": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 200.0
+              }
+            }
+          },
+          "derpy-artillery-min_range": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 128.0
+              }
+            }
+          },
+          "derpy-artillery-range": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 672.0
+              }
+            }
+          },
+          "derpy-artillery-turret-rotation-speed": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 0.0001
+              }
+            }
+          },
+          "show-max-underground-distance-icon": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "thick"
+              }
+            }
+          },
+          "show-max-underground-distance-on-hover": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "sqt-disable-modify-chests": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "sqt-disable-modify-circuits": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "sqt-disable-modify-drills": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "sqt-disable-modify-machines": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "sqt-disable-modify-pipes": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "sqt-disable-modify-solar": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "sqt-disable-modify-steam": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "sqt-disable-modify-trees": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "sqt-disable-modify-turrets": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "sqt-disable-modify-misc": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "sqt-blacklist-types": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": ""
+              }
+            }
+          },
+          "sqt-blacklist-names": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": ""
+              }
+            }
+          },
+          "sqt-remove-collision": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "sqt-remove-collision-types": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "tree"
+              }
+            }
+          },
+          "sqt-remove-collision-names": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": ""
+              }
+            }
+          },
+          "vehphy-tiremarks-duration": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 3600.0
+              }
+            }
+          },
+          "visible-planets-override-show-planets": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "visible-planets-planetslib-compat": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "visible-planets-planetslib-scale": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 0.2
+              }
+            }
+          },
+          "visible-planets-planetslib-x": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": -7.5
+              }
+            }
+          },
+          "visible-planets-planetslib-y": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": -7.5
+              }
+            }
+          },
+          "visible-planets-planetslib-tint": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 0.5
+              }
+            }
+          },
+          "light-size": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 70
+              }
+            }
+          },
+          "bobmods-library-recipe-cleanup": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "ion-cannon-radius": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 25
+              }
+            }
+          },
+          "ion-cannon-heatup-multiplier": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 2
+              }
+            }
+          },
+          "ion-cannon-laser-damage": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 2500
+              }
+            }
+          },
+          "ion-cannon-explosion-damage": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 1000
+              }
+            }
+          },
+          "ion-cannon-electric-damage": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 1000
+              }
+            }
+          },
+          "ion-cannon-flames": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "ion-cannon-bob-updates": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "ion-cannon-early-recipe": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "ion-cannon-1x1-controler": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "elevated-pipes--max-underground-distance": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 10
+              }
+            }
+          },
+          "elevated-pipes--freezes": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "only-apply-to-earth": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "settings-character-selection": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "default"
+              }
+            }
+          },
+          "settings-chunks-multiplier": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 2
+              }
+            }
+          },
+          "settings-chunks-probability": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 50
+              }
+            }
+          },
+          "settings-crashsite": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "settings-crashsite-bonus": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "more"
+              }
+            }
+          },
+          "settings-enemy-health": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "normal"
+              }
+            }
+          },
+          "settings-loaders-active": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "settings-loaders-cost": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "normal"
+              }
+            }
+          },
+          "settings-recipe-cost": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "normal"
+              }
+            }
+          },
+          "settings-spoilage-multiplier": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 200
+              }
+            }
+          },
+          "settings-status-panels": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "electric-only"
+              }
+            }
+          },
+          "settings-warehouse-abandonments": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "settings-warehouse-barren": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "settings-warehouse-scaling": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 200
+              }
+            }
+          },
+          "settings-warehouse-spacing": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "common"
+              }
+            }
+          },
+          "settings-world-daynightcycle": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "long"
+              }
+            }
+          },
+          "spaceship-expended-cargo-slots": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 80
+              }
+            }
+          },
+          "oarc-mod-default-enable-secondary-spawns-on-other-surfaces": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "oarc-mod-main-force-name": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "Main Force"
+              }
+            }
+          },
+          "oarc-mod-linked-chest-size": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 200
+              }
+            }
+          },
+          "PlanetsLib-enable-additional-centrifuge-fluidboxes": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "PlanetsLib-enable-argon": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "PlanetsLib-enable-carbon-dioxide": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "PlanetsLib-enable-nitrogen": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "PlanetsLib-enable-oxygen": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "PlanetsLib-enable-temperature": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "PlanetsLib-enforce-gas-percentage": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "PlanetsLib-warn-on-hidden-prerequisites": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "PlanetsLib-update-vanilla-recipe-productivity-techs": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "PlanetsLib-unlink-hidden-prerequisites": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "PlanetsLib-enhanced-tooltips": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "PlanetsLib-enable-detailed-logs": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "bb-sane-loader-balance": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "bb-hyper-u-dist": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 17
+              }
+            }
+          },
+          "bb-extreme-u-dist": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 21
+              }
+            }
+          },
+          "bb-ultimate-u-dist": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 27
+              }
+            }
+          },
+          "bb-hyper-speed": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 90
+              }
+            }
+          },
+          "bb-extreme-speed": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 120
+              }
+            }
+          },
+          "bb-ultimate-speed": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 150
+              }
+            }
+          }
+        }
+      },
+      "runtime-global": {
+        "_type": "dictionary",
+        "_flag": 0,
+        "value": {
+          "transition-speed-cargo-plane": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 90.1367011229795
+              }
+            }
+          },
+          "transition-speed-cargo-plane-carbon-fiber": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 63.73627259784389
+              }
+            }
+          },
+          "transition-speed-flying-fortress": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 118.01664451133274
+              }
+            }
+          },
+          "transition-speed-flying-fortress-carbon-fiber": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 83.45036962684553
+              }
+            }
+          },
+          "transition-speed-gunship": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 102.20541221621149
+              }
+            }
+          },
+          "transition-speed-gunship-carbon-fiber": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 72.27014005204956
+              }
+            }
+          },
+          "transition-speed-jet": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 118.01664451133274
+              }
+            }
+          },
+          "transition-speed-jet-carbon-fiber": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 83.45036962684553
+              }
+            }
+          },
+          "aircraft-realism-strict-runway-checking": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "aircraft-realism-strict-runway-checking-maximum-tile-vehicle-friction": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 0.9
+              }
+            }
+          },
+          "aircraft-realism-strict-runway-max-taxi-speed": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 35.0
+              }
+            }
+          },
+          "aircraft-emit-pollution": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "aircraft-pollution-amount": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 0.1
+              }
+            }
+          },
+          "aircraft-realism-environmental-impact": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "aircraft-realism-airborne-damage-immunity": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "aircraft-speed-unit": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "km/h"
+              }
+            }
+          },
+          "autodeconstruct-remove-wired": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "autodeconstruct-preserve-inserter-chains": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "autodeconstruct-remove-target": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "autodeconstruct-remove-beacons": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "autodeconstruct-remove-belts": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "autodeconstruct-remove-wired-belts": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "autodeconstruct-remove-fluid-drills": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "autodeconstruct-build-pipes": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "autodeconstruct-pipe-name": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "pipe"
+              }
+            }
+          },
+          "autodeconstruct-blacklist": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": ""
+              }
+            }
+          },
+          "autodeconstruct-ore-blacklist": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": ""
+              }
+            }
+          },
+          "discoscience-high-quality": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "ee-aggregate-include-hidden": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "ee-prevent-initial-pause": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "ee-testing-lab-match-research": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "ee-override-debug-world": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "fill4me-maximum-ammo-value": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 0
+              }
+            }
+          },
+          "fill4me-maximum-fuel-value": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 0
+              }
+            }
+          },
+          "fill4me-refill-ignores-range-limit": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "honk-default-sound": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "steam"
+              }
+            }
+          },
+          "honk-sound-locos-none": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": ""
+              }
+            }
+          },
+          "honk-sound-locos-boat": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "boat_engine"
+              }
+            }
+          },
+          "honk-sound-locos-diesel": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "locomotive"
+              }
+            }
+          },
+          "honk-sound-locos-ship": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "cargo_ship_engine"
+              }
+            }
+          },
+          "honk-sound-locos-steam": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "y_loco_fs_steam_green,yir_loco_sel_blue,y_loco_steam_wt450,y_loco_ses_std,y_loco_ses_red,yir_mre044,yir_loco_steam_wt580of,yir_kr_green,SteamTrains-locomotive"
+              }
+            }
+          },
+          "honk-sound-start-boat": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "honk-double-boat"
+              }
+            }
+          },
+          "honk-sound-station-boat": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "honk-single-boat"
+              }
+            }
+          },
+          "honk-sound-signal-boat": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "none"
+              }
+            }
+          },
+          "honk-sound-manual-boat": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "auto"
+              }
+            }
+          },
+          "honk-sound-manual-alt-boat": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "honk-single-boat"
+              }
+            }
+          },
+          "honk-sound-start-diesel": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "honk-double-diesel"
+              }
+            }
+          },
+          "honk-sound-station-diesel": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "none"
+              }
+            }
+          },
+          "honk-sound-signal-diesel": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "none"
+              }
+            }
+          },
+          "honk-sound-manual-diesel": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "auto"
+              }
+            }
+          },
+          "honk-sound-manual-alt-diesel": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "honk-single-diesel"
+              }
+            }
+          },
+          "honk-sound-start-ship": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "honk-double-ship"
+              }
+            }
+          },
+          "honk-sound-station-ship": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "honk-single-ship"
+              }
+            }
+          },
+          "honk-sound-signal-ship": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "none"
+              }
+            }
+          },
+          "honk-sound-manual-ship": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "auto"
+              }
+            }
+          },
+          "honk-sound-manual-alt-ship": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "honk-single-ship"
+              }
+            }
+          },
+          "honk-sound-start-steam": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "honk-double-steam"
+              }
+            }
+          },
+          "honk-sound-station-steam": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "honk-single-steam"
+              }
+            }
+          },
+          "honk-sound-signal-steam": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "none"
+              }
+            }
+          },
+          "honk-sound-manual-steam": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "auto"
+              }
+            }
+          },
+          "honk-sound-manual-alt-steam": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "honk-single-steam"
+              }
+            }
+          },
+          "milestones_check_frequency": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 60
+              }
+            }
+          },
+          "milestones_initial_preset": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": ""
+              }
+            }
+          },
+          "charxpmod_afk": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 15
+              }
+            }
+          },
+          "charxpmod_death_penal": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 0
+              }
+            }
+          },
+          "charxpmod_time_ratio_xp": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "charxpmod_print_critical": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "charxpmod_allow_xp_by_tech": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "charxpmod_allow_xp_by_kill": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "charxpmod_allow_xp_by_rocket": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "charxpmod_allow_xp_by_mining": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "vehicle-collection-interval": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 30
+              }
+            }
+          },
+          "vehicle-mining-disallow-resources": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": ""
+              }
+            }
+          },
+          "vehicle-mining-interval": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 60
+              }
+            }
+          },
+          "vehicle-mining-multiplier": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 100
+              }
+            }
+          },
+          "vehicle-mining-requires-movement": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "waterway_reach_increase": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 100
+              }
+            }
+          },
+          "prevent_waterway_rail_connections": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "disable-distribute": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "disable-inventory-cleanup": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "global-max-inventory-cleanup-range": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 1000
+              }
+            }
+          },
+          "Factorissimo2-free-recursion": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "Factorissimo2-hide-recursion": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "Factorissimo2-hide-recursion-2": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "Factorissimo2-better-recursion-2": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "Factorissimo2-indestructible-buildings": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "jetpack-fall-on-damage": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "jetpack-fuel-consumption": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 100
+              }
+            }
+          },
+          "jetpack-speed-reduces-shields": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 50
+              }
+            }
+          },
+          "jetpack-thrust-stacks": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "visible-planets-regen-renders": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "visible-planets-planet-init-scale": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 0.0
+              }
+            }
+          },
+          "visible-planets-planet-scale": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 6.0
+              }
+            }
+          },
+          "visible-planets-planet-pos-x": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": -75
+              }
+            }
+          },
+          "visible-planets-planet-pos-y": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 20
+              }
+            }
+          },
+          "visible-planets-planet-init-dist": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 200
+              }
+            }
+          },
+          "visible-planets-planet-anim-dur": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 300
+              }
+            }
+          },
+          "visible-planets-planet-angle": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 0
+              }
+            }
+          },
+          "visible-planets-enable-parallax": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "visible-planets-parallax-factor": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 3.0
+              }
+            }
+          },
+          "visible-planets-enable-rotation": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "visible-planets-rotation-speed": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 0.01
+              }
+            }
+          },
+          "Kux-CoreLib_on_load_LogEvents_Summary": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "ion-cannon-auto-targeting": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "ion-cannon-target-worms": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "ion-cannon-auto-target-visible": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "ion-cannon-cooldown-seconds": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 300
+              }
+            }
+          },
+          "ion-cannon-chart-tag-duration": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 720
+              }
+            }
+          },
+          "ion-cannon-min-cannons-ready": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 2
+              }
+            }
+          },
+          "ion-cannon-cheat-menu": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "aspr-repair-per-batch": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 48
+              }
+            }
+          },
+          "aspr-health-ratio": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 0.5
+              }
+            }
+          },
+          "Culling-Per-Chunk": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 0.75
+              }
+            }
+          },
+          "biter-factions-debug-mode": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "map-gen-scale": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 6.0
+              }
+            }
+          },
+          "spawn-position": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "Custom (fill in x,y below)"
+              }
+            }
+          },
+          "spawn-x": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 2064.0
+              }
+            }
+          },
+          "spawn-y": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 406.0
+              }
+            }
+          },
+          "repeat-map": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "use-large-map": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "safe-zone-size": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 5
+              }
+            }
+          },
+          "oarc-mod-welcome-msg-title": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "Welcome to Factorial Factory"
+              }
+            }
+          },
+          "oarc-mod-welcome-msg": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "AAAAAAAAAAA"
+              }
+            }
+          },
+          "oarc-mod-discord-invite": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "Insert Discord Invite Here!"
+              }
+            }
+          },
+          "oarc-mod-enable-main-team": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "oarc-mod-enable-separate-teams": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "oarc-mod-allow-moats-around-spawns": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "oarc-mod-enable-moat-bridging": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "oarc-mod-minimum-distance-to-existing-chunks": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 20
+              }
+            }
+          },
+          "oarc-mod-near-spawn-distance": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 100
+              }
+            }
+          },
+          "oarc-mod-far-spawn-distance": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 500
+              }
+            }
+          },
+          "oarc-mod-enable-buddy-spawn": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "oarc-mod-enable-offline-protection": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "oarc-mod-enable-shared-team-vision": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "oarc-mod-enable-shared-team-chat": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "oarc-mod-enable-friendly-teams": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "oarc-mod-enable-cease-fire": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "oarc-mod-enable-shared-spawns": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "oarc-mod-number-of-players-per-shared-spawn": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 3
+              }
+            }
+          },
+          "oarc-mod-enable-friendly-fire": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "oarc-mod-default-surface": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "nauvis"
+              }
+            }
+          },
+          "oarc-mod-scale-resources-around-spawns": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "oarc-mod-enable-shared-power": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "oarc-mod-enable-shared-chest": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "oarc-mod-enable-coin-shop": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "oarc-mod-modified-enemy-spawning": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "oarc-mod-minimum-online-time": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 15
+              }
+            }
+          },
+          "oarc-mod-respawn-cooldown-min": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 5
+              }
+            }
+          },
+          "oarc-mod-enable-regrowth": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "oarc-mod-enable-world-eater": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "oarc-mod-enable-abandoned-base-cleanup": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "oarc-mod-regrowth-cleanup-interval-min": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 60
+              }
+            }
+          },
+          "oarc-mod-spawn-general-radius-tiles": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 64
+              }
+            }
+          },
+          "oarc-mod-spawn-general-moat-width-tiles": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 8
+              }
+            }
+          },
+          "oarc-mod-spawn-general-tree-width-tiles": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 5
+              }
+            }
+          },
+          "oarc-mod-spawn-general-enable-resources-circle-shape": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "circle"
+              }
+            }
+          },
+          "oarc-mod-spawn-general-enable-force-tiles": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "oarc-mod-spawn-general-shape": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "circle"
+              }
+            }
+          },
+          "oarc-mod-resource-placement-enabled": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "oarc-mod-resource-placement-distance-to-edge": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 20
+              }
+            }
+          },
+          "oarc-mod-resource-placement-degrees-offset": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 120
+              }
+            }
+          },
+          "oarc-mod-resource-placement-degrees-final": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 240
+              }
+            }
+          },
+          "oarc-mod-resource-placement-vertical-offset": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 20
+              }
+            }
+          },
+          "oarc-mod-resource-placement-horizontal-offset": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 20
+              }
+            }
+          },
+          "oarc-mod-resource-placement-linear-spacing": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 6
+              }
+            }
+          },
+          "oarc-mod-resource-placement-size-multiplier": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 1.0
+              }
+            }
+          },
+          "oarc-mod-resource-placement-amount-multiplier": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 1.0
+              }
+            }
+          }
+        }
+      },
+      "runtime-per-user": {
+        "_type": "dictionary",
+        "_flag": 0,
+        "value": {
+          "aircraft-realism-user-enable-gauges": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "aircraft-realism-user-speed-unit": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "km/h"
+              }
+            }
+          },
+          "aircraft-realism-user-low-fuel-warning-percentage": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 10
+              }
+            }
+          },
+          "aircraft-realism-sounds-enabled": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "ee-default-infinity-filters": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": ""
+              }
+            }
+          },
+          "ee-inventory-sync": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "ee-auto-alt-mode": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "ee-start-in-editor": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "ee-testing-lab": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "off"
+              }
+            }
+          },
+          "fill4me-ignore-ammo-radius": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "fill4me-ammo-load-limit": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "both"
+              }
+            }
+          },
+          "fill4me-ammo-load-percent": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 25.0
+              }
+            }
+          },
+          "fill4me-ammo-load-count": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 10
+              }
+            }
+          },
+          "fill4me-blacklist-fuel": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": ""
+              }
+            }
+          },
+          "milestones_compact_list": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "milestones_list_by_group": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "milestones_show_estimations": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "milestones_show_incomplete": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "milestones_disable_chat_notifications": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "milestones_write_file": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "charxpmod_hide_xp_panel": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "charxpmod_print_xp_user": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "statsgui-single-line": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "statsgui-adjust-for-fps-ups": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "statsgui-adjust-for-clock": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "statsgui-show-playtime-in-days": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "statsgui-show-sensor-research": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "statsgui-show-sensor-position": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "statsgui-show-sensor-evolution": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "statsgui-show-sensor-pollution": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "statsgui-show-sensor-playtime": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "statsgui-show-sensor-daytime": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "todolist-auto-assign": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "todolist-click-edit-task": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "right-button"
+              }
+            }
+          },
+          "todolist-show-button": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "todolist-show-log": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "todolist-translation-mode": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "default"
+              }
+            }
+          },
+          "todolist-window-height": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 600
+              }
+            }
+          },
+          "VehicleSnap_amount": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 16
+              }
+            }
+          },
+          "bobmods-inserters-button-enable": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "bobmods-inserters-gui-position": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "right"
+              }
+            }
+          },
+          "bobmods-inserters-show-window": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "left"
+              }
+            }
+          },
+          "cleanup-logistic-request-overflow": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "distribution-delay": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 0.9
+              }
+            }
+          },
+          "drop-trash-to-chests": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "enable-ed": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "ignored-entities": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": ""
+              }
+            }
+          },
+          "info": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "inventory-cleanup-custom-trash": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "iron-plate:800 copper-plate:600 steel-plate:600 stone-brick:400 artillery-shell:0"
+              }
+            }
+          },
+          "max-inventory-cleanup-drop-range": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 30
+              }
+            }
+          },
+          "take-from-car": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "Factorissimo2-preview-size": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 300
+              }
+            }
+          },
+          "Factorissimo2-preview-zoom": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 1.0
+              }
+            }
+          },
+          "jetpack-print-thrust": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "vehicle-finder-locate-cars": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "vehicle-finder-locate-tanks": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "vehicle-finder-locate-spidertrons": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "vehicle-finder-force": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "vehicle-finder-sound": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "vehicle-finder-color": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "PCPBU-bool-sequential-upgrades-allowed-setting": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "PCPBU-bool-sideloading-belts-included-setting": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": false
+              }
+            }
+          },
+          "PCPBU-bool-splitters-included-setting": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "PCPBU-bool-upgrade-all-selected-threads-setting": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "ion-cannon-play-voices": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "ion-cannon-voice-volume": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 70
+              }
+            }
+          },
+          "ion-cannon-voice-style": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "CommandAndConquer"
+              }
+            }
+          },
+          "ion-cannon-play-klaxon": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "string",
+                "_flag": 0,
+                "value": "local"
+              }
+            }
+          },
+          "ion-cannon-klaxon-volume": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 70
+              }
+            }
+          },
+          "ion-cannon-ready-ticks": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "signed_int",
+                "_flag": 0,
+                "value": 360
+              }
+            }
+          },
+          "ion-cannon-custom-alerts": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "bool",
+                "_flag": 0,
+                "value": true
+              }
+            }
+          },
+          "elevated-pipes--opacity": {
+            "_type": "dictionary",
+            "_flag": 0,
+            "value": {
+              "value": {
+                "_type": "number",
+                "_flag": 0,
+                "value": 1.0
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

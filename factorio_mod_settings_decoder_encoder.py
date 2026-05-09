@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import re
 import struct
 import sys
 from io import BytesIO
@@ -362,22 +363,245 @@ def encode_mod_settings(input_path: str | Path, output_path: str | Path):
     print(f"OK: Encoded successfully: {input_path} -> {output_path}")
 
 
+class LuaTableParser:
+    """A parser for declarative Lua tables found in Factorio settings.lua files."""
+
+    def __init__(self, text: str):
+        text = re.sub(r'--\[\[.*?\]\]', '', text, flags=re.DOTALL)
+        text = re.sub(r'--.*?\n', '\n', text)
+        self.text = text
+        self.tokens = []
+        self._tokenize()
+
+    def _tokenize(self):
+        token_specification = [
+            ('STRING_DOUBLE', r'"(?:[^"\\]|\\.)*"'),
+            ('STRING_SINGLE', r"'(?:[^'\\]|\\.)*'"),
+            ('STRING_LONG',   r'\[\[.*?\]\]'),
+            ('NUMBER',        r'-?\d+(?:\.\d+)?(?:[eE][+-]?\d+)?'),
+            ('BOOL',          r'\b(?:true|false)\b'),
+            ('IDENT',         r'\b[a-zA-Z_][a-zA-Z0-9_-]*\b'),
+            ('CHAR',          r'[{}=,;\[\]]'),
+            ('SKIP',          r'[ \t\r\n]+'),
+            ('MISMATCH',      r'.'),
+        ]
+        tok_regex = '|'.join(f'(?P<{name}>{pattern})' for name, pattern in token_specification)
+        for mo in re.finditer(tok_regex, self.text, re.DOTALL):
+            kind = mo.lastgroup
+            value = mo.group(kind)
+            if kind == 'SKIP' or kind == 'MISMATCH':
+                continue
+            self.tokens.append((kind, value))
+
+    def parse(self) -> list:
+        settings = []
+        i = 0
+        while i < len(self.tokens):
+            if self.tokens[i][1] == '{':
+                try:
+                    val, next_idx = self._parse_table(i)
+                    if isinstance(val, dict) and "type" in val and "name" in val:
+                        settings.append(val)
+                    elif isinstance(val, list):
+                        for item in val:
+                            if isinstance(item, dict) and "type" in item and "name" in item:
+                                settings.append(item)
+                    i = next_idx
+                except Exception:
+                    i += 1
+            else:
+                i += 1
+        return settings
+
+    def _parse_table(self, idx: int) -> tuple[any, int]:
+        idx += 1
+        table_dict = {}
+        table_list = []
+        is_dict = False
+        while idx < len(self.tokens):
+            token_type, token_val = self.tokens[idx]
+            if token_val == '}':
+                idx += 1
+                return (table_dict if is_dict else (table_list if table_list else {})), idx
+            if token_val in (',', ';'):
+                idx += 1
+                continue
+            has_explicit_key = False
+            key_name = None
+            if token_type == 'IDENT' and idx + 1 < len(self.tokens) and self.tokens[idx+1][1] == '=':
+                key_name = token_val
+                idx += 2
+                has_explicit_key = True
+                is_dict = True
+            elif token_val == '[' and idx + 3 < len(self.tokens) and self.tokens[idx+2][1] == ']' and self.tokens[idx+3][1] == '=':
+                key_tok_type, key_tok_val = self.tokens[idx+1]
+                if key_tok_type in ('STRING_DOUBLE', 'STRING_SINGLE'):
+                    key_name = key_tok_val[1:-1]
+                else:
+                    key_name = key_tok_val
+                idx += 4
+                has_explicit_key = True
+                is_dict = True
+            val_type, val_str = self.tokens[idx]
+            val = None
+            next_idx = idx
+            if val_str == '{':
+                val, next_idx = self._parse_table(idx)
+            elif val_type in ('STRING_DOUBLE', 'STRING_SINGLE'):
+                val = val_str[1:-1]
+                next_idx += 1
+            elif val_type == 'STRING_LONG':
+                val = val_str[2:-2]
+                next_idx += 1
+            elif val_type == 'NUMBER':
+                val = float(val_str) if '.' in val_str else int(val_str)
+                next_idx += 1
+            elif val_type == 'BOOL':
+                val = (val_str == 'true')
+                next_idx += 1
+            else:
+                val = val_str
+                next_idx += 1
+            if has_explicit_key:
+                table_dict[key_name] = val
+            else:
+                table_list.append(val)
+            idx = next_idx
+        return (table_dict if is_dict else table_list), idx
+
+
+def generate_schema(mods_dir_path: str | Path, output_schema_path: str | Path):
+    """Scans mods_dir_path recursively for settings files, parses them, and saves a schema."""
+    root = Path(mods_dir_path)
+    schema = {}
+    
+    # Factorio settings stage files in exact load order
+    target_filenames = ["settings.lua", "settings-updates.lua", "settings-final-fixes.lua"]
+    
+    for mod_dir in root.iterdir():
+        if mod_dir.is_dir() and not mod_dir.name.startswith('.'):
+            mod_prototypes = []
+            for fname in target_filenames:
+                p = mod_dir / fname
+                if p.exists():
+                    try:
+                        text = p.read_text(encoding='utf-8', errors='replace')
+                        parser = LuaTableParser(text)
+                        prototypes = parser.parse()
+                        if prototypes:
+                            mod_prototypes.extend(prototypes)
+                    except Exception as e:
+                        print(f"Warning: Failed to parse {fname} for mod '{mod_dir.name}': {e}")
+            if mod_prototypes:
+                # Deduplicate and update in load order
+                unique_protos = []
+                seen_names = set()
+                for proto in mod_prototypes:
+                    name = proto.get("name")
+                    if name:
+                        if name not in seen_names:
+                            seen_names.add(name)
+                            unique_protos.append(proto)
+                        else:
+                            # Update existing prototype fields with values from later stage files (overrides)
+                            for idx, existing in enumerate(unique_protos):
+                                if existing.get("name") == name:
+                                    unique_protos[idx].update(proto)
+                schema[mod_dir.name] = unique_protos
+
+    Path(output_schema_path).write_text(
+        json.dumps(schema, indent=2, ensure_ascii=False),
+        encoding="utf-8",
+    )
+    print(f"OK: Schema generated successfully: {mods_dir_path} -> {output_schema_path}")
+
+
+def validate_settings(settings_path: str | Path, schema_path: str | Path):
+    """Validates settings JSON against mod-settings-schema JSON."""
+    raw_schema = json.loads(Path(schema_path).read_text(encoding='utf-8'))
+    
+    # Flatten schema by setting name
+    flat_schema = {}
+    for mod_name, prototypes in raw_schema.items():
+        for proto in prototypes:
+            setting_name = proto.get("name")
+            if setting_name:
+                flat_schema[setting_name] = proto
+
+    decoded = json.loads(Path(settings_path).read_text(encoding='utf-8'))
+    settings = decoded.get("settings", {})
+    
+    errors = []
+    warnings = []
+    
+    for section_name in ["startup", "runtime-global", "runtime-per-user"]:
+        section_dict = settings.get(section_name, {})
+        for setting_name, val in section_dict.items():
+            proto = flat_schema.get(setting_name)
+            if not proto:
+                warnings.append(f"Setting '{setting_name}' exists in JSON, but is not defined in the loaded mods schema.")
+                continue
+                
+            expected_sec = proto.get("setting_type")
+            if expected_sec and expected_sec != section_name:
+                errors.append(f"Setting '{setting_name}' is in section '{section_name}', but mod specifies it belongs to '{expected_sec}'.")
+                
+            proto_type = proto.get("type")
+            if proto_type == "bool-setting":
+                if not isinstance(val, bool):
+                    errors.append(f"Setting '{setting_name}' must be a boolean, but got {type(val).__name__} ({val}).")
+            elif proto_type == "string-setting":
+                if not isinstance(val, str):
+                    errors.append(f"Setting '{setting_name}' must be a string, but got {type(val).__name__} ({val}).")
+                allowed = proto.get("allowed_values")
+                if allowed and val not in allowed:
+                    errors.append(f"Setting '{setting_name}' value '{val}' is invalid. Allowed: {allowed}.")
+            elif proto_type in ("int-setting", "double-setting"):
+                if not isinstance(val, (int, float)):
+                    errors.append(f"Setting '{setting_name}' must be a number, but got {type(val).__name__} ({val}).")
+                else:
+                    min_val = proto.get("minimum_value")
+                    max_val = proto.get("maximum_value")
+                    if min_val is not None and val < min_val:
+                        errors.append(f"Setting '{setting_name}' value {val} is below minimum allowed: {min_val}.")
+                    if max_val is not None and val > max_val:
+                        errors.append(f"Setting '{setting_name}' value {val} is above maximum allowed: {max_val}.")
+                        
+    print("=== Validation Results ===")
+    print(f"Errors (Invalid values): {len(errors)}")
+    print(f"Warnings (Other mods settings): {len(warnings)}")
+    
+    if errors:
+        print("\nErrors:")
+        for err in errors:
+            print(f"  [ERROR] {err}")
+        sys.exit(1)
+    else:
+        print("\nOK: All settings match the schema perfectly!")
+
+
 def main():
     if len(sys.argv) < 4:
         print("Usage:")
         print("  python factorio_mod_settings_decoder_encoder.py decode <input_dat> <output_json>")
         print("  python factorio_mod_settings_decoder_encoder.py encode <input_json> <output_dat>")
+        print("  python factorio_mod_settings_decoder_encoder.py schema <mods_dir> <output_schema_json>")
+        print("  python factorio_mod_settings_decoder_encoder.py validate <settings_json> <schema_json>")
         return
 
     command = sys.argv[1].lower()
-    input_file = sys.argv[2]
-    output_file = sys.argv[3]
+    arg1 = sys.argv[2]
+    arg2 = sys.argv[3]
 
     try:
         if command == "decode":
-            decode_mod_settings(input_file, output_file)
+            decode_mod_settings(arg1, arg2)
         elif command == "encode":
-            encode_mod_settings(input_file, output_file)
+            encode_mod_settings(arg1, arg2)
+        elif command == "schema":
+            generate_schema(arg1, arg2)
+        elif command == "validate":
+            validate_settings(arg1, arg2)
         else:
             print(f"Unknown command: {command}")
     except Exception as e:
